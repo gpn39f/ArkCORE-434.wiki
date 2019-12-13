@@ -4,5 +4,5 @@
 [[ArkCORE 735|home-735]]<br>
 
 
-
-[Help for Edit Mode: Markdown](https://markdown.de/syntax/)
+Edit this Wiki:
+[Help for Markdown as Edit-Modus](https://daringfireball.net/projects/markdown/syntax)
