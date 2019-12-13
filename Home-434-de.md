@@ -2,7 +2,7 @@
 
 ### Seiten Navigator
 
-[[Installations-Anleitungen|(/Installations Anleitungen 434 de/)]]
+[Installations-Anleitungen](/Installations Anleitungen 434 de/)
 
 [[Datenbank-Struktur|/Datenbank Struktur 434 de/]]
 
