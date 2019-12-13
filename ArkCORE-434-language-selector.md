@@ -1,4 +1,4 @@
-[Back to Welcome](/wiki/)<br><br>
+[Back to Welcome](/gpn39f/ArkCORE-434/wiki/)<br><br>
 
 [[English|Home 434 en]]<br>
 [[German|Home 434 de]]<br>
