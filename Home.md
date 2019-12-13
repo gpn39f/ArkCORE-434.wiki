@@ -1,7 +1,7 @@
 ### Welcome to the ArkCORE wiki!<br>
 
-[[ArkCORE 434|home-434]]<br>
-[[ArkCORE 735|home-735]]<br>
+[[ArkCORE 434|ArkCORE 434 language selector]]<br>
+[[ArkCORE 735|ArkCORE 735 language selector]]<br>
 
 
 Edit this Wiki:
