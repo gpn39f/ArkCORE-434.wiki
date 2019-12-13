@@ -2,21 +2,21 @@
 
 ### Installation Windows 10
 
-1.) Voraussetzungen
-2.) Core Installation
-3.) Server Installation
-4.) Datenbank Installation
-5.) Netzwerk
-6.) Besondere Server Einstellungen
-7.) Client Einstellungen
+1.) Voraussetzungen<br>
+2.) Core Installation<br>
+3.) Server Installation<br>
+4.) Datenbank Installation<br>
+5.) Netzwerk<br>
+6.) Besondere Server Einstellungen<br>
+7.) Client Einstellungen<br>
 
 ### Installation Linux
 
-1.) Voraussetzungen
-2.) Core Installation
-3.) Server Installation
-4.) Datenbank Installation
-5.) Netzwerk
-6.) Besondere Server Einstellungen
-7.) Client Einstellungen
+1.) Voraussetzungen<br>
+2.) Core Installation<br>
+3.) Server Installation<br>
+4.) Datenbank Installation<br>
+5.) Netzwerk<br>
+6.) Besondere Server Einstellungen<br>
+7.) Client Einstellungen<br>
 
