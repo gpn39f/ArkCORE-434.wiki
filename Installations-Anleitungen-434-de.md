@@ -12,11 +12,11 @@
 
 ### Installation Linux (Debian 10)
 
-1.) [[Voraussetzungen|/Voraussetzungen Debian-10 de/]]<br>
-2.) [[Core Installation|/Core Installation Debian-10 de/]]<br>
-3.) [[Server Installation|/Server Installation Debian-10 de/]]<br>
-4.) [[Datenbank Installation|/Datenbank Installation Debian-10 de/]]<br>
-5.) [[Netzwerk|/Netzwerk Debian-10 de/]]<br>
-6.) [[Server Einstellungen|/Server Einstellungen Debian-10 de/]]<br>
-7.) [[Client Einstellungen|/Client Einstellungen Debian-10 de/]]<br>
+1.) [[Voraussetzungen|/Voraussetzungen 434 Debian-10 de/]]<br>
+2.) [[Core Installation|/Core Installation 434 Debian-10 de/]]<br>
+3.) [[Server Installation|/Server Installation 434 Debian-10 de/]]<br>
+4.) [[Datenbank Installation|/Datenbank Installation 434 Debian-10 de/]]<br>
+5.) [[Netzwerk|/Netzwerk 434 Debian-10 de/]]<br>
+6.) [[Server Einstellungen|/Server Einstellungen 434 Debian-10 de/]]<br>
+7.) [[Client Einstellungen|/Client Einstellungen 434 Debian-10 de/]]<br>
 
