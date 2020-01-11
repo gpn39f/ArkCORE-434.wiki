@@ -64,5 +64,100 @@ Der Editor kann von der Konsole mit dem namen 'code' gestartet werden.
 In diesem Tutorial machen wir die Core Installation unter dem User-Namen Arkania.
 Als Passwort-Beispiel dient 'Ark+000+a'
 
+## MySQL ##
+Starte den MySQL Dienst einmal, um alle internen Dateien zu erzeugen. 
+<pre>
+sudo service mysql restart
+sudo service mysql stop
+</pre>
+Wir editieren die mariaDB Konfiguration
+<pre>
+sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
+</pre>
+Folgende Zeilen werden gebraucht
+<pre>
+# * Basic Settings
+	bind-address = 0.0.0.0
+	default_authentication_plugin = mysql_native_password
+# * Character sets
+	character-set-server   = utf8
+	collation-server       = utf8_general_ci
+	lower_case_table_names = 1
+</pre>
+Wir starten den Dienst wieder
+<pre>
+sudo service mysql restart
+</pre>
+und melden uns an. Das erste mal benötigen wir kein Passwort
+<pre>
+sudo service mysql restart
+sudo mysql
+</pre>
+Wir fügen alle nötigen Namen und Privilegien hinzu. Als Beispiel:
+<pre>
+CREATE USER 'root'@'localhost' IDENTIFIED BY 'Ark+003+';
+GRANT ALL privileges ON *.* TO 'root'@'localhost';
+update mysql.user set plugin='' where user='root
+
+CREATE USER 'arkania'@'localhost' IDENTIFIED BY 'Ark+004+';
+GRANT ALL privileges ON *.* TO 'arkania'@'localhost';
+CREATE USER 'arkania'@'%' IDENTIFIED BY 'Ark+004+';
+GRANT ALL PRIVILEGES ON *.* TO 'arkania'@'%';
+
+CREATE USER 'standard-benutzer'@'localhost' IDENTIFIED BY 'Ark+005+';
+GRANT ALL PRIVILEGES ON *.* TO 'standard-benutzer'@'localhost';
+CREATE USER 'standard-benutzer'@'%' IDENTIFIED BY 'Ark+005+';
+GRANT ALL privileges ON *.* TO 'standard-benutzer'@'%';
+</pre>
+Ein Test um uns die Daten anzuzeigen
+<pre>
+test mit authentication_string
+SELECT user,authentication_string,plugin,host FROM mysql.user;
+test mit password
+SELECT user,password,plugin,host FROM mysql.user;
+</pre>
+Abschließend aufräumen und den Dienst neu starten
+<pre>
+FLUSH PRIVILEGES;
+sudo service mysql restart
+</pre>
+und die Sicherheit des Servers erhöhen
+<pre>
+sudo mysql_secure_installation
+</pre>
+
+## Die Firewall ##
+<pre>
+sudo iptables -A INPUT -p tcp --destination-port 3306 -j ACCEPT
+sudo iptables -A INPUT -p tcp --destination-port 8085 -j ACCEPT
+sudo iptables -A INPUT -p tcp --destination-port 8081 -j ACCEPT
+sudo iptables -A INPUT -p tcp --destination-port 3724 -j ACCEPT     
+sudo iptables -A INPUT -p tcp --destination-port 1119 -j ACCEPT
+</pre>
+Test-Aufrufe um die Funktion zu bewerten:
+<pre>
+iptables -L
+ip a
+bei problemen test von verschiedenen computers machen...
+test from this computer: sudo nmap -sS 127.0.0.1
+test from other computer: sudo nmap -sS 192.168.xxx.xxx
+test from other network: sudo nmap -sS 'xxxxx.spdns.de'
+</pre>
+
+## openssl :  ##
+Für jeden Benutzer muss ich mich einloggen und einmalig folgenden Befehl aufrufen:
+<pre>
+ssh-keygen -b 2048 -t rsa
+</pre>
+Damit sind der Ordner /home/benutzer/.ssh und die ssl schlüssel erstellt.
+Wer für bestimmte Benutzer schon schlüssel hat, kann sie nun überschreiben und die Rechte dafür ändern 
+<pre>
+cd /home/benutzer/.ssh/
+chmod 600 id_rsa
+</pre>
+
+
+
+
 Zurück zur Übersicht [Installations Anleitung](/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de)
 
