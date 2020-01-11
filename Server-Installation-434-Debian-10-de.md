@@ -8,7 +8,7 @@ https://drive.google.com/drive/folders/0B8q0yc6MkL0ncHR0SnB3VVRTN2c
 Das Zip-Passwort findest du auch dort:
 <pre>
 https://drive.google.com/open?id=0B8q0yc6MkL0nbUk0ZHNEQ3BkZTg
-<pre>
+</pre>
 
 
 Editiere die Konfigurations Dateien unter $HOME/arkania-434/server.r/etc/
