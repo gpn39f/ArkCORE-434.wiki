@@ -150,8 +150,8 @@ Für jeden Benutzer muss ich mich einloggen und einmalig folgenden Befehl aufruf
 <pre>
 ssh-keygen -b 2048 -t rsa
 </pre>
-Damit sind der Ordner /home/benutzer/.ssh und jeweils neue ssl Schlüssel erstellt.
-Wer für bestimmte Benutzer schon Schlüssel hat, kann sie nun überschreiben und die Rechte dafür ändern. 
+Damit sind der Ordner /home/benutzer/.ssh und jeweils neue ssh Schlüssel (private und öffentlich) erstellt.
+Wer für bestimmte Benutzer schon Schlüssel hat, kann sie einfach überschreiben, muss danach aber die Rechte für den lokalen Schlüssel ändern. 
 <pre>
 cd /home/benutzer/.ssh/
 chmod 600 id_rsa
