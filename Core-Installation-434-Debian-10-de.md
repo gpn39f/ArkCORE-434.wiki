@@ -22,7 +22,7 @@ Klone den Emulator
 <pre>
 git clone -b master git://github.com/gpn39f/ArkCORE-434.git core
 </pre>
-Konfiguriere den Emulator (for debugging change .r to .d and add: -DCMAKE_BUILD_TYPE=Debug)
+Konfiguriere den Emulator (für debug ersetze .r zu .d und erweitere um: -DCMAKE_BUILD_TYPE=Debug)
 <pre>
 cmake -S $HOME/arkcore-434/core -B $HOME/arkcore-434/build.r -DCMAKE_INSTALL_PREFIX=/$HOME/arkcore-434/server.r -DTOOLS=0 -DSCRIPTS=1
 </pre>
