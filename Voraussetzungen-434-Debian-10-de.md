@@ -93,11 +93,11 @@ und melden uns an. Das erste mal benötigen wir kein Passwort
 sudo service mysql restart
 sudo mysql
 </pre>
-Wir fügen alle nötigen Namen und Privilegien hinzu. Als Beispiel:
+Wir fügen alle weiteren nötigen Namen und Privilegien hinzu. Als Beispiel:
 <pre>
-CREATE USER 'root'@'localhost' IDENTIFIED BY 'Ark+003+';
-GRANT ALL privileges ON *.* TO 'root'@'localhost';
-update mysql.user set plugin='' where user='root
+entweder:  CREATE USER 'root'@'localhost' IDENTIFIED BY 'Ark+003+';
+oder:      UPDATE mysql.user SET plugin='', password='Ark+003+' WHERE user='root'   
+eventuell: GRANT ALL privileges ON *.* TO 'root'@'localhost';
 
 CREATE USER 'arkania'@'localhost' IDENTIFIED BY 'Ark+004+';
 GRANT ALL privileges ON *.* TO 'arkania'@'localhost';
