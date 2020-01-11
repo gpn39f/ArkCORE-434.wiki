@@ -3,13 +3,13 @@ Zurück zur [[Installations Anleitung|/gpn39f/ArkCORE-434/wiki/Installations-Anl
 Ausgangspunkt ist eine neue Installation von Debian-10.<br>
 
 ## Dem Standard-User Root ermöglichen ##
-Je nach Installation-Weise haben wir keinen Benutzer root bzw. der Standard-User hat keine sudo Rechte.<br>
+Je nach Installation-Weise haben wir keinen Benutzer root bzw. der Standard-User hat keine sudo Rechte.
 Root Konsole aufrufen mit ctrl-alt-F3  (die Terminal Fenster werden mit F1 bis F6 aufgerufen. evt ausprobieren.) 
 <pre>
 usermod -aG root frank
 usermod -aG sudo frank
 </pre>
-Zurück zur Gnome-Anmeldung mit alt-f1
+Zurück zur Gnome-Anmeldung mit alt-f1.<br>
 !! Erst nach einem Reboot wird unsere Änderung aktiv und wir können sudo benutzen.
 
 ## Erste Software in Konsole installieren ##
