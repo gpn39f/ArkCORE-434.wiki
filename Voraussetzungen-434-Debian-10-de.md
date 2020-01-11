@@ -64,4 +64,5 @@ Der Editor kann von der Konsole mit dem namen 'code' gestartet werden.
 In diesem Tutorial machen wir die Core Installation unter dem User-Namen Arkania.
 Als Passwort-Beispiel dient 'Ark+000+a'
 
+Zurück zur [[Installations Anleitung|/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de]]
 
