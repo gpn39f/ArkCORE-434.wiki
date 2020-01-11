@@ -62,7 +62,7 @@ Der Editor kann von der Konsole mit dem namen 'code' gestartet werden.
 
 ## Arkania Benutzer hinzufügen ##
 In diesem Tutorial machen wir die Core Installation unter dem User-Namen Arkania.
-Als Passwort-Beispiel dient 'Ark+000+a'
+Als Passwort-Beispiel dient 'Ark+000+'
 
 ## MySQL ##
 Starte den MySQL Dienst einmal, um alle internen Dateien zu erzeugen. 
