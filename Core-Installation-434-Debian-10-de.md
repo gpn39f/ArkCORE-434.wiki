@@ -17,7 +17,7 @@ mkdir server.r/log
 mkdir server.r/log/gm
 </pre>
 Bemerkung1: Wenn $HOME nicht funktioniert, dann logge Dich aus und mit dem Benutzer arkania neu an.<br>
-Bemerkung2: Wer release und debug Versionen benötigt, kann Verzeichnisse mit den Endungen .r und .d erstellen<br>
+Bemerkung2: Wer release und debug Versionen benötigt, kann Verzeichnisse mit den Endungen .r und .d erstellen<br><br>
 Klone den Emulator
 <pre>
 git clone -b master git://github.com/gpn39f/ArkCORE-434.git core
