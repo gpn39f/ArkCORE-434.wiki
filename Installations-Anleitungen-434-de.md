@@ -11,8 +11,7 @@
 7.) Client Einstellungen<br>
 
 ### Installation Linux (Debian 10)
-
-1.) [[Voraussetzungen|/Voraussetzungen 434 Debian-10 de/]]<br>
+1.) [Voraussetzungen](/Voraussetzungen 434 Debian-10 de/)<br>
 2.) [[Core Installation|/Core Installation 434 Debian-10 de/]]<br>
 3.) [[Server Installation|/Server Installation 434 Debian-10 de/]]<br>
 4.) [[Datenbank Installation|/Datenbank Installation 434 Debian-10 de/]]<br>
