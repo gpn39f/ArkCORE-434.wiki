@@ -144,19 +144,17 @@ test from other computer: sudo nmap -sS 192.168.xxx.xxx
 test from other network: sudo nmap -sS 'xxxxx.spdns.de'
 </pre>
 
-## openssl :  ##
+## Openssl :  ##
 Für jeden Benutzer muss ich mich einloggen und einmalig folgenden Befehl aufrufen:
 <pre>
 ssh-keygen -b 2048 -t rsa
 </pre>
-Damit sind der Ordner /home/benutzer/.ssh und die ssl schlüssel erstellt.
-Wer für bestimmte Benutzer schon schlüssel hat, kann sie nun überschreiben und die Rechte dafür ändern 
+Damit sind der Ordner /home/benutzer/.ssh und jeweils neue ssl Schlüssel erstellt.
+Wer für bestimmte Benutzer schon Schlüssel hat, kann sie nun überschreiben und die Rechte dafür ändern. 
 <pre>
 cd /home/benutzer/.ssh/
 chmod 600 id_rsa
 </pre>
-
-
 
 
 Zurück zur Übersicht [Installations Anleitung](/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de)
