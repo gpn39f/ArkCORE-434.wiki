@@ -10,9 +10,9 @@ Erstelle die benötigten Verzeichnisse
 <pre>
 mkdir arkcore-434
 cd $HOME/arkcore-434
-mkdir build.d
-mkdir server.d
-mkdir server.d/data
+mkdir build.r
+mkdir server.r
+mkdir server.r/data
 </pre>
 Bemerkung: Wenn $HOME nicht funktioniert, dann logge Dich aus und mit dem Benutzer arkania neu an.<br>
 
@@ -22,20 +22,20 @@ git clone -b master git://github.com/gpn39f/ArkCORE-434.git core
 </pre>
 Konfiguriere den Emulator (for debugging add: -DCMAKE_BUILD_TYPE=Debug)
 <pre>
-cmake -S $HOME/arkcore-434/core -B $HOME/arkcore-434/build.d -DCMAKE_INSTALL_PREFIX=/$HOME/arkcore-434/server.d -DTOOLS=0 -DSCRIPTS=1
+cmake -S $HOME/arkcore-434/core -B $HOME/arkcore-434/build.r -DCMAKE_INSTALL_PREFIX=/$HOME/arkcore-434/server.r -DTOOLS=0 -DSCRIPTS=1
 </pre>
 Compilieren und Installieren
 <pre>
-cd $HOME/arkcore-434/build.d
+cd $HOME/arkcore-434/build.r
 make -j (Anzahl der CPU Kerne.. Beispiel make -j 4)
 make install
 </pre>
 Kopiere die Konfigurationsdateien
 <pre>
-cd $HOME/arkcore-434/server.d/etc
+cd $HOME/arkcore-434/server.r/etc
 cp worldserver.conf.dist worldserver.conf
 cp authserver.conf.dist authserver.conf
-cd $HOME/arkcore-434/server.d
+cd $HOME/arkcore-434/server.r
 </pre>
 
 Zurück zur Übersicht [Installations Anleitung](/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de)
