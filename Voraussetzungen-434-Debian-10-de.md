@@ -31,7 +31,7 @@ snap install notepad-plus-plus
 apt-get install git clang cmake make gcc g++ libmariadbclient-dev mariadb-server libssl-dev libbz2-dev libreadline-dev libncurses-dev libboost-all-dev p7zip default-libmysqlclient-dev 
 apt-get install libace-6.* libace-dev
 </pre>
-this next part give us many more warnings and notes while making the core. it's not neccasary, so u can step over this.
+Den nächsten Schritt kann man überspringen. Er gibt sehr viele Warnungen und Bemerkungen beim Compilieren aus, die den Entwicklern helfen Fehler zu finden. 
 <pre>
 update-alternatives --install /usr/bin/cc cc /usr/bin/clang 100
 update-alternatives --install /usr/bin/c++ c++ /usr/bin/clang 100
