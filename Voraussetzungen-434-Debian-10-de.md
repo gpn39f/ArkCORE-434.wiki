@@ -134,7 +134,7 @@ sudo iptables -A INPUT -p tcp --destination-port 8081 -j ACCEPT
 sudo iptables -A INPUT -p tcp --destination-port 3724 -j ACCEPT     
 sudo iptables -A INPUT -p tcp --destination-port 1119 -j ACCEPT
 </pre>
-Test-Aufrufe um die Funktion zu bewerten:
+Test-Aufrufe um die Firewallzu bewerten:
 <pre>
 iptables -L
 ip a
