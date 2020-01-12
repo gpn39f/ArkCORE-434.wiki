@@ -1,4 +1,4 @@
-[[Back to Site-Navigation|Home-434-de]]
+[[Back to Site-Navigation|Home-434-en]]
 
 ### Installation Windows 10
 
@@ -20,4 +20,4 @@
 6.) [[Server Properties|Server Properties 434 Debian-10 en]]<br>
 7.) [[Client Properties|Client Properties 434 Debian-10 en]]<br>
 
-[[Back to Site-Navigation|Home-434-de]]
+[[Back to Site-Navigation|Home-434-en]]
