@@ -28,8 +28,10 @@ cmake -S $HOME/arkcore-434/core -B $HOME/arkcore-434/build.r -DCMAKE_INSTALL_PRE
 </pre>
 Compilieren und Installieren
 <pre>
+cd $HOME/arkcore-434/
+rm -rf build.r
 cd $HOME/arkcore-434/build.r
-make -j (Anzahl der CPU Kerne.. Beispiel make -j 4)
+make -j (Anzahl der CPU Kerne plus 1.. Beispiel make -j 5)
 make install
 </pre>
 Kopiere die Konfigurationsdateien
