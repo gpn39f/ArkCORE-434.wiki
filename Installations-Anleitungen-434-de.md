@@ -1,4 +1,4 @@
-[Zurück zur Seiten-Navigation](/gpn39f/ArkCORE-434/wiki/Home-434-de/)
+[[Zurück zur Seiten-Navigation|Home-434-de]]
 
 ### Installation Windows 10
 
