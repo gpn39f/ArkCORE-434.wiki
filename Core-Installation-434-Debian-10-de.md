@@ -24,12 +24,12 @@ git clone -b master git://github.com/gpn39f/ArkCORE-434.git core
 </pre>
 Konfiguriere den Emulator (für debug ersetze .r zu .d und erweitere um: -DCMAKE_BUILD_TYPE=Debug)
 <pre>
+rm -rf build.r
+mkdir build.r
 cmake -S $HOME/arkcore-434/core -B $HOME/arkcore-434/build.r -DCMAKE_INSTALL_PREFIX=/$HOME/arkcore-434/server.r -DTOOLS=0 -DSCRIPTS=1
 </pre>
 Compilieren und Installieren
 <pre>
-cd $HOME/arkcore-434/
-rm -rf build.r
 cd $HOME/arkcore-434/build.r
 make -j (Anzahl der CPU Kerne plus 1.. Beispiel make -j 5)
 make install
