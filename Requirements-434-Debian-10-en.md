@@ -33,8 +33,8 @@ apt-get install libace-6. * libace-dev
 </pre>
 You can skip the next step. It issues a lot of compile warnings and comments to help developers find bugs.
 <pre>
-update-alternatives --install / usr / bin / cc cc / usr / bin / clang 100
-update-alternatives --install / usr / bin / c ++ c ++ / usr / bin / clang 100
+update-alternatives --install/usr/bin/cc cc/usr/bin/clang 100
+update-alternatives --install/usr/bin/c ++ c ++/usr/bin/clang 100
 </pre>
 
 ## Install additional software under Gnome ##
@@ -63,7 +63,7 @@ The editor can be started from the console with the name 'code'.
 
 ## Arkania add user ##
 In this tutorial we do the core installation under the user name Arkania.
-'Ark + 000 +' serves as a password example
+'Ark+000 +' serves as a password example
 
 ## MySQL ##
 Start the MySQL service once to create all internal files.
@@ -96,19 +96,19 @@ sudo mysql
 </pre>
 We add all other necessary names and privileges. As an an example:
 <pre>
-either: CREATE USER 'root' @ 'localhost' IDENTIFIED BY 'Ark + 003 +';
-or: UPDATE mysql.user SET plugin = '', password = 'Ark + 003 +' WHERE user = 'root'
-possibly: GRANT ALL privileges ON *. * TO 'root' @ 'localhost';
+either: CREATE USER 'root'@'localhost' IDENTIFIED BY 'Ark+003 +';
+or: UPDATE mysql.user SET plugin = '', password = 'Ark+003 +' WHERE user = 'root'
+possibly: GRANT ALL privileges ON *. * TO 'root'@'localhost';
 
-CREATE USER 'arkania' @ 'localhost' IDENTIFIED BY 'Ark + 004 +';
-GRANT ALL privileges ON *. * TO 'arkania' @ 'localhost';
-CREATE USER 'arkania' @ '%' IDENTIFIED BY 'Ark + 004 +';
-GRANT ALL PRIVILEGES ON *. * TO 'arkania' @ '%';
+CREATE USER 'arkania'@'localhost' IDENTIFIED BY 'Ark+004 +';
+GRANT ALL privileges ON *. * TO 'arkania'@'localhost';
+CREATE USER 'arkania'@'%' IDENTIFIED BY 'Ark+004 +';
+GRANT ALL PRIVILEGES ON *. * TO 'arkania'@'%';
 
-CREATE USER 'standard user' @ 'localhost' IDENTIFIED BY 'Ark + 005 +';
-GRANT ALL PRIVILEGES ON *. * TO 'standard user' @ 'localhost';
-CREATE USER 'standard user' @ '%' IDENTIFIED BY 'Ark + 005 +';
-GRANT ALL privileges ON *. * TO 'standard user' @ '%';
+CREATE USER 'standard user'@'localhost' IDENTIFIED BY 'Ark+005 +';
+GRANT ALL PRIVILEGES ON *. * TO 'standard user'@'localhost';
+CREATE USER 'standard user'@'%' IDENTIFIED BY 'Ark+005 +';
+GRANT ALL privileges ON *. * TO 'standard user'@'%';
 </pre>
 A test to show us the data
 <pre>
