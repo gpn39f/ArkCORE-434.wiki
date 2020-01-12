@@ -2,13 +2,13 @@ Volver a la descripción general [[Instrucciones de instalación|Install-Tutoria
 
 Las herramientas de extracción no funcionan actualmente.
 Descargue los archivos dbc, mapas, mmaps y vmaps del servidor.
-<Pre>
+<pre>
 https://drive.google.com/drive/folders/0B8q0yc6MkL0ncHR0SnB3VVRTN2c
-</ Pre>
+</pre>
 También puede encontrar la contraseña zip allí:
-<Pre>
+<pre>
 https://drive.google.com/open?id=0B8q0yc6MkL0nbUk0ZHNEQ3BkZTg
-</ Pre>
+</pre>
 
 
 Edite los archivos de configuración en $HOME/arkania-434/server.r/etc/
