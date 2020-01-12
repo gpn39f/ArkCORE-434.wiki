@@ -1,4 +1,4 @@
-Zurück zur Übersicht [Installations Anleitung](/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de)
+Zurück zur Übersicht [[Installations Anleitung|Installations-Anleitungen-434-de]]
 
 Ausgangspunkt ist eine neue Installation von Debian-10.<br>
 
@@ -158,5 +158,5 @@ chmod 600 id_rsa
 </pre>
 
 
-Zurück zur Übersicht [Installations Anleitung](/gpn39f/ArkCORE-434/wiki/Installations-Anleitungen-434-de)
+Zurück zur Übersicht [[Installations Anleitung|Installations-Anleitungen-434-de]]
 
