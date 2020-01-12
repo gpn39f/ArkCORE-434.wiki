@@ -20,4 +20,4 @@
 6.) [[Server Einstellungen|Server Einstellungen 434 Debian-10 de]]<br>
 7.) [[Client Einstellungen|Client Einstellungen 434 Debian-10 de]]<br>
 
-[Zurück zur Seiten-Navigation](/gpn39f/ArkCORE-434/wiki/Home-434-de/)
+[[Zurück zur Seiten-Navigation|Home-434-de]]
