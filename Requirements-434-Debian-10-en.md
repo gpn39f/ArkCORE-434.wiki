@@ -26,6 +26,7 @@ apt install nmap
 apt install chromium chromium-l10n
 snap install dbeaver-ce
 snap install notepad-plus-plus
+sudo apt install kdiff3
 </pre>
 <pre>
 apt-get install git clang cmake make gcc g ++ libmariadbclient-dev mariadb-server libssl-dev libbz2-dev libreadline-dev libncurses-dev libboost-all-dev p7zip default-libmysqlclient-dev
