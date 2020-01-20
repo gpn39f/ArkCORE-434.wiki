@@ -1,6 +1,6 @@
-[Volver a Bienvenido](/gpn39f/ArkCORE-434/wiki/)
+[Volver al inicio](/gpn39f/ArkCORE-434/wiki/)
 
-### Navegador del sitio
+### Opciones disponibles
 
 [[Tutorial de instalación|Install Tutorial 434 es]]
 
